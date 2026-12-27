@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<style>
+    body{
+        font-family:Arial,sans-serif;
+        background-color:lightblue;
+    }
+    h1{
+        color: rgb(161, 8, 8);
+        width: 100px;
+        text-align: center;
+    }
+    .form-container {
+        width:400px;
+        margin: 50px auto;
+        padding: 25px;
+        background-color: white;
+        border-radius: 10px;
+    }
+    h2{
+        text-align: center;
+        color: darkblue;
+    }
+    label{
+        font-weight: bold;
+    }
+    input,select{
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border: 1px solid gray;
+        border-radius: 5px;
+        box-sizing: border-box;
+    }
+    input[type="radio"],
+    input[type="checkbox"]{
+        width:auto;
+    }
+    .button{
+         width: 100%;
+        padding: 10px;
+        background-color: darkblue;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    .button:hover{
+        background-color: blue;
+    }
+</style>
+</head>
+<body>
+    <div class="form-container">
+    <h1><b>REGISTRATION FORM </b></h1>
+    <form action="https://www.google.com" method="post">
+        <label for="First Name">First Name: </label>
+        <input type="text" name="First Name" ID="First Name" required/>
+        <br />
+
+        <label for="Last Name">Last Name: </label>
+        <input type="text" name="Last Name" ID="Last Name" required/>
+        <br />
+
+         <label for="">Age: </label>
+        <input type="number" min="13" max="65"/>
+        <br />
+
+         <label for="">Email: </label>
+        <input type="email" placeholder="example@gmail.com"/>
+        <br />
+
+        <label for="">Password: </label>
+        <input type="password" name="" id="" required/>
+        <br />
+
+        <label for="">Date of Birth: </label>
+        <input type="date" name="" id="" />
+        <br />
+
+        <label for="">Time: </label>
+        <input type="time" name="" id="" />
+        <br /> 
+
+        <label for="">Linkedln URL:</label>
+        <input type="url"/>
+        <br />
+
+        <label for="">Ranga:</label>
+        <input type="range" min="0" max="100"/>
+        <br />
+
+        <label for="">Gender:</label>
+        <br />
+
+        <input type="radio" name="Gender" id="Female" value="f"/>
+        <label for="Female">Female</label><br />
+        <input type="radio" name="Gender" id="Male" value="m"/>
+        <label for="Male">Male</label><br />
+        <input type="radio" name="Gender" id="Others" value="o"/>
+        <label for="Others">Others</label><br />
+        <br />
+
+        <label for="">Branch:</label>
+        <br />
+
+        <input type="checkbox" name="Branch" id="CSE" value="CSE"/>
+        <label for="CSE">CSE</label><br />
+        <input type="checkbox" name="Branch" id="CSM" value="CSM"/>
+        <label for="CSM">CSM</label><br />
+        <input type="checkbox" name="Branch" id="EEE" value="EEE"/>
+        <label for="EEE">EEE</label><br />
+        <input type="checkbox" name="Branch" id="Others" value="Others"/>
+        <label for="Others">Others</label><br />
+        <br />
+
+        <label for="">Courses :</label>
+        <br />
+        <select name="Courses" id="">
+            <option value="">select</option>
+            <option value="b.tech">B.Tech</option>
+            <option value="diploma">Diploma</option>
+            <option value="mba">MBA</option>
+        </select>
+        <br /> 
+
+        <input type="submit" value="submit"/>
+</form>
+</div>
+</body>
+</html>

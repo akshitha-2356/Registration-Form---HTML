@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Bava ❤️</title>
+<meta name="theme-color" content="#140008">
+<style>
+:root{
+  --bg:#080006; --panel:#16040d; --pink:#ff4f8b; --rose:#ff8fb3;
+  --gold:#ffd88a; --text:#fff7fa; --muted:#e8b9c8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:var(--text); font-family:Georgia, "Times New Roman", serif;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(255,55,120,.18), transparent 28%),
+    radial-gradient(circle at 80% 30%, rgba(255,180,120,.10), transparent 30%),
+    linear-gradient(180deg,#090006,#16000d 45%,#050004);
+  overflow-x:hidden;
+}
+a{color:inherit;text-decoration:none}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:28px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,0,85,.10),transparent 45%,rgba(255,170,90,.08));pointer-events:none}
+.glow{position:absolute;width:360px;height:360px;border-radius:50%;filter:blur(80px);background:rgba(255,38,111,.18);animation:float 7s ease-in-out infinite}
+.glow.one{top:-100px;left:-100px}.glow.two{right:-100px;bottom:-120px;animation-delay:2s}
+.hero-inner{max-width:850px;position:relative;z-index:2}
+.eyebrow{letter-spacing:4px;text-transform:uppercase;color:var(--rose);font-size:.82rem}
+h1{font-size:clamp(3rem,11vw,7.5rem);line-height:.9;margin:18px 0;color:#fff;text-shadow:0 0 35px rgba(255,75,139,.35)}
+h1 span{color:var(--pink)}
+.subtitle{font-size:clamp(1.05rem,3vw,1.45rem);color:var(--muted);line-height:1.7}
+.btn{
+ display:inline-block;margin:18px 8px;padding:13px 24px;border-radius:999px;
+ border:1px solid rgba(255,143,179,.45);background:rgba(255,255,255,.07);
+ backdrop-filter:blur(10px);font-weight:bold;transition:.3s
+}
+.btn:hover{transform:translateY(-3px);background:rgba(255,79,139,.18)}
+.section{padding:90px 20px;max-width:1100px;margin:auto}
+.section-title{text-align:center;font-size:clamp(2rem,6vw,3.5rem);margin:0 0 15px}
+.section-title span{color:var(--pink)}
+.section-intro{text-align:center;color:var(--muted);max-width:700px;margin:0 auto 42px;line-height:1.8}
+.card{
+ background:linear-gradient(145deg,rgba(255,255,255,.07),rgba(255,255,255,.025));
+ border:1px solid rgba(255,143,179,.16);border-radius:28px;padding:30px;
+ box-shadow:0 20px 70px rgba(0,0,0,.25);backdrop-filter:blur(8px)
+}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:32px 0}
+.timebox{min-width:90px;padding:18px 14px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.10)}
+.timebox b{display:block;font-size:2rem;color:var(--gold)}
+.timebox small{color:var(--muted)}
+.letter{font-size:1.15rem;line-height:2;color:#ffeaf1}
+.letter .signature{color:var(--rose);font-size:1.35rem;margin-top:25px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px}
+.photo{position:relative;overflow:hidden;border-radius:22px;aspect-ratio:4/5;background:#200610;cursor:pointer}
+.photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .55s}
+.photo:hover img{transform:scale(1.06)}
+.photo:after{content:"❤️";position:absolute;right:12px;bottom:10px;opacity:.75}
+.reasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.reason{padding:24px;border-radius:22px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.08)}
+.reason .icon{font-size:2rem}.reason h3{margin:12px 0 8px}.reason p{color:var(--muted);line-height:1.6}
+.big-quote{text-align:center;font-size:clamp(1.5rem,4vw,2.6rem);line-height:1.5;padding:30px}
+.final{text-align:center;padding-bottom:110px}
+.final h2{font-size:clamp(2.6rem,8vw,5rem);margin:15px 0}
+footer{text-align:center;color:#b98799;padding:25px;border-top:1px solid rgba(255,255,255,.07);font-size:.9rem}
+.hearts{position:fixed;inset:0;pointer-events:none;z-index:10;overflow:hidden}
+.heart{position:absolute;bottom:-40px;animation:rise linear forwards;opacity:.8}
+@keyframes rise{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+@keyframes float{50%{transform:translate(30px,25px) scale(1.08)}}
+#lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:100;align-items:center;justify-content:center;padding:20px}
+#lightbox img{max-width:94vw;max-height:90vh;border-radius:20px;box-shadow:0 20px 100px rgba(255,70,130,.25)}
+#lightbox button{position:absolute;top:18px;right:18px;border:0;background:#fff;color:#111;border-radius:50%;width:42px;height:42px;font-size:24px}
+@media(max-width:600px){.section{padding:65px 16px}.card{padding:22px}.timebox{min-width:75px}.timebox b{font-size:1.55rem}}
+</style>
+</head>
+<body>
+<div class="hearts" id="hearts"></div>
+
+<header class="hero" id="home">
+  <div class="glow one"></div><div class="glow two"></div>
+  <div class="hero-inner">
+    <div class="eyebrow">A little surprise made with love</div>
+    <h1>Happy Birthday,<br><span>Bava ❤️</span></h1>
+    <p class="subtitle">To the person who makes my ordinary days feel special. This little corner of the internet is just for you.</p>
+    <a class="btn" href="#letter">Open Your Love Letter 💌</a>
+    <a class="btn" href="#memories">See Our Memories 📸</a>
+  </div>
+</header>
+
+<section class="section" id="countdown">
+  <h2 class="section-title">Counting Down to <span>Your Day</span> 🎂</h2>
+  <p class="section-intro">September 27 is not just another date. It's the day someone very special came into this world.</p>
+  <div class="countdown">
+    <div class="timebox"><b id="days">00</b><small>Days</small></div>
+    <div class="timebox"><b id="hours">00</b><small>Hours</small></div>
+    <div class="timebox"><b id="mins">00</b><small>Minutes</small></div>
+    <div class="timebox"><b id="secs">00</b><small>Seconds</small></div>
+  </div>
+</section>
+
+<section class="section" id="letter">
+  <div class="card">
+    <h2 class="section-title">A Letter <span>For You</span> 💌</h2>
+    <div class="letter">
+      <p>My dear Bava,</p>
+      <p>On your birthday, I just want you to know how grateful I am for every smile, every memory, every little moment and every time you have been there. You have become such a beautiful part of my life.</p>
+      <p>I hope this new year of your life brings you happiness, success, peace and all the dreams you are working towards. No matter how simple the day is, having you in my life makes it more meaningful.</p>
+      <p>Keep smiling, keep believing in yourself, and never forget how loved and special you are. Today is your day, so celebrate it with the biggest smile. ❤️</p>
+      <p class="signature">With all my love,<br>Your Wife ❤️</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2 class="section-title">Why You're <span>Special</span> 🥰</h2>
+  <p class="section-intro">A few things my heart wants you to remember.</p>
+  <div class="reasons">
+    <div class="reason"><div class="icon">❤️</div><h3>Your Smile</h3><p>One smile from you can make a difficult day feel a little lighter.</p></div>
+    <div class="reason"><div class="icon">🤝</div><h3>Your Presence</h3><p>Being together makes even ordinary moments feel like memories worth keeping.</p></div>
+    <div class="reason"><div class="icon">✨</div><h3>Your Dreams</h3><p>I hope you always chase your dreams and become everything you want to be.</p></div>
+    <div class="reason"><div class="icon">🌹</div><h3>Our Bond</h3><p>Every photo here is a tiny reminder of the story we are creating together.</p></div>
+  </div>
+</section>
+
+<section class="section" id="memories">
+  <h2 class="section-title">Our <span>Memories</span> 📸</h2>
+  <p class="section-intro">Tap any photo to see it larger.</p>
+  <div class="gallery">
+    <div class="photo" onclick="openLightbox('images/photo01.jpg')"><img src="images/photo01.jpg" alt="Our memory" loading="lazy"></div>
+    <div class="photo" onclick="openLightbox('images/photo02.jpg')"><img src="images/photo02.jpg" alt="Our memory" loading="lazy"></div>
+    <div class="photo" onclick="openLightbox('images/photo03.jpg')"><img src="images/photo03.jpg" alt="Our memory" loading="lazy"></div>
+    <div class="photo" onclick="openLightbox('images/photo04.jpg')"><img src="images/photo04.jpg" alt="Our memory" loading="lazy"></div>
+    <div class="photo" onclick="openLightbox('images/photo05.jpg')"><img src="images/photo05.jpg" alt="Our memory" loading="lazy"></div>
+    <div class="photo" onclick="openLightbox('images/photo06.jpg')"><img src="images/photo06.jpg" alt="Our memory" loading="lazy"></div>
+    <div class="photo" onclick="openLightbox('images/photo07.jpg')"><img src="images/photo07.jpg" alt="Our memory" loading="lazy"></div>
+    <div class="photo" onclick="openLightbox('images/photo08.jpg')"><img src="images/photo08.jpg" alt="Our memory" loading="lazy"></div>
+    <div class="photo" onclick="openLightbox('images/photo09.jpg')"><img src="images/photo09.jpg" alt="Our memory" loading="lazy"></div>
+    <div class="photo" onclick="openLightbox('images/photo10.jpg')"><img src="images/photo10.jpg" alt="Our memory" loading="lazy"></div>
+    <div class="photo" onclick="openLightbox('images/photo11.jpg')"><img src="images/photo11.jpg" alt="Our memory" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="card big-quote">
+    “Among all the moments life gives us,<br>
+    <span style="color:#ff8fb3">my favorite ones are the ones with you. ❤️</span>”
+  </div>
+</section>
+
+<section class="section final">
+  <div class="eyebrow">One last thing...</div>
+  <h2>Happy Birthday, My Love ❤️</h2>
+  <p class="section-intro">May your 21st year be filled with beautiful memories, big achievements, endless smiles and lots of love.</p>
+  <button class="btn" onclick="celebrate()">Tap for a Birthday Surprise 🎁</button>
+</section>
+
+<footer>Made with ❤️ especially for Bava • 27 September</footer>
+
+<div id="lightbox" onclick="closeLightbox(event)">
+  <button onclick="closeLightbox(event)">×</button>
+  <img id="lightboxImg" src="" alt="Memory">
+</div>
+
+<script>
+const birthday = new Date(new Date().getFullYear(), 8, 27, 0, 0, 0);
+if(new Date() > birthday) birthday.setFullYear(birthday.getFullYear()+1);
+function updateCountdown(){
+  const d=birthday-new Date();
+  const vals=[Math.max(0,Math.floor(d/86400000)),Math.max(0,Math.floor(d/3600000)%24),Math.max(0,Math.floor(d/60000)%60),Math.max(0,Math.floor(d/1000)%60)];
+  ["days","hours","mins","secs"].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,"0"));
+}
+updateCountdown(); setInterval(updateCountdown,1000);
+
+function openLightbox(src){document.getElementById("lightboxImg").src=src;document.getElementById("lightbox").style.display="flex"}
+function closeLightbox(e){if(e.target.id==="lightbox" || e.target.tagName==="BUTTON") document.getElementById("lightbox").style.display="none"}
+
+function spawnHeart(){
+ const h=document.createElement("div");h.className="heart";h.textContent=["❤️","💗","💕","💖","💘"][Math.floor(Math.random()*5)];
+ h.style.left=Math.random()*100+"vw";h.style.fontSize=(14+Math.random()*22)+"px";h.style.animationDuration=(5+Math.random()*6)+"s";
+ document.getElementById("hearts").appendChild(h);setTimeout(()=>h.remove(),12000)
+}
+setInterval(spawnHeart,700);
+
+function celebrate(){
+ for(let i=0;i<35;i++) setTimeout(spawnHeart,i*70);
+ alert("🎂 Happy Birthday, Bava! ❤️\n\nYou are loved more than words can say. Have the most beautiful birthday!");
+}
+</script>
+</body>
+</html>
